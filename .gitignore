@@ -1,0 +1,30 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+*secret*
+
+# Dependencies & builds
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+*.pyc
+
+# Logs & local data
+*.log
+logs/
+*.db
+*.sqlite
+data/local/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
