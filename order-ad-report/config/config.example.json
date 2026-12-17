@@ -1,0 +1,41 @@
+{
+  "_说明": "复制为 config.json 并填入真实值；config.json 已被 .gitignore 忽略，不会入库",
+  "spreadsheet_token": "<你的飞书电子表格 token>",
+  "sheets": {
+    "orders": "<订单页 sheet id>",
+    "ads": "<广告页 sheet id>"
+  },
+  "orders": {
+    "max_rows": 6000,
+    "columns": {
+      "total_price": "F",
+      "actual_pay": "G",
+      "pay_method": "H",
+      "pay_time": "I",
+      "order_status": "J",
+      "order_time": "K"
+    }
+  },
+  "ads": {
+    "last_row": 400,
+    "year_hint": 2026,
+    "_块说明": "广告页两个花费块的列位与数据起始行（工作表行号，1 基）；键名沿用内部代号",
+    "samuel": { "date_col": "A", "cost_col": "B", "first_data_row": 8 },
+    "egg":    { "date_col": "K", "cost_col": "L", "first_data_row": 5 }
+  },
+  "ledger": {
+    "recent_days": 3,
+    "currency": "MOP",
+    "path": "data/ledger.csv"
+  },
+  "push": {
+    "identity": "bot",
+    "open_id": "<接收日报的飞书 open_id>",
+    "chat_id": "<接收日报的群 chat_id>"
+  },
+  "reader": {
+    "identity": "bot",
+    "command": "lark-cli.cmd",
+    "bot_app_name": "<读表机器人应用名>"
+  }
+}
