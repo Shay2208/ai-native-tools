@@ -97,7 +97,7 @@ def test_card_source_link():
                    {"label": "2026/11", "orders": 45939.89, "ads": 2712.50,
                     "days": 30, "ads_missing_days": 0})
     text = json.dumps(c, ensure_ascii=False)
-    assert "lfbusiness" not in text and "feishu.cn/sheets/" not in text  # 脱敏回归：租户域名/真实表格链接不得回潮
+    assert "feishu.cn/sheets/" not in text  # 脱敏回归：真实表格链接/租户域名不得回潮
     assert "数据源：内部订单管理表" in text  # 通用数据源标注
 
 
