@@ -28,3 +28,6 @@ jobs:
           node-version: "24"
       - name: Syntax check (no deps)
         run: for f in auto-publish/service/*.mjs; do node --check "$f"; done
+      - name: Unit tests (no deps)
+        working-directory: auto-publish
+        run: node --test test/*.test.mjs
